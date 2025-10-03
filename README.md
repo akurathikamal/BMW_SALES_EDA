@@ -3,6 +3,9 @@
 ## 📌 Project Overview
 
 This project explores a comprehensive BMW vehicle dataset using Python-based EDA techniques. The goal is to uncover business-relevant insights across model performance, pricing, mileage, fuel types, transmission preferences, and regional trends. The analysis is designed to support strategic decisions in marketing, inventory, and product development.
+<br>
+<br>
+code(Jupyter Notebook) :[BMW_EDA_CODE_LINK](https://github.com/akurathikamal/BMW_SALES_EDA/blob/main/BMW_EDA.ipynb)
 
 ---
 
